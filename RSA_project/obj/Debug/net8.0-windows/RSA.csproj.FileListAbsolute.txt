@@ -1,0 +1,17 @@
+E:\antoanmang\RSA\RSA_project\obj\Debug\net8.0-windows\RSA.csproj.GenerateResource.cache
+E:\antoanmang\RSA\RSA_project\obj\Debug\net8.0-windows\RSA.GeneratedMSBuildEditorConfig.editorconfig
+E:\antoanmang\RSA\RSA_project\obj\Debug\net8.0-windows\RSA.AssemblyInfoInputs.cache
+E:\antoanmang\RSA\RSA_project\obj\Debug\net8.0-windows\RSA.AssemblyInfo.cs
+E:\antoanmang\RSA\RSA_project\obj\Debug\net8.0-windows\RSA.csproj.CoreCompileInputs.cache
+E:\antoanmang\RSA\RSA_project\obj\Debug\net8.0-windows\RSA.sourcelink.json
+E:\antoanmang\RSA\RSA_project\bin\Debug\net8.0-windows\RSA.exe
+E:\antoanmang\RSA\RSA_project\bin\Debug\net8.0-windows\RSA.deps.json
+E:\antoanmang\RSA\RSA_project\bin\Debug\net8.0-windows\RSA.runtimeconfig.json
+E:\antoanmang\RSA\RSA_project\bin\Debug\net8.0-windows\RSA.dll
+E:\antoanmang\RSA\RSA_project\bin\Debug\net8.0-windows\RSA.pdb
+E:\antoanmang\RSA\RSA_project\obj\Debug\net8.0-windows\RSA.frmRSA.resources
+E:\antoanmang\RSA\RSA_project\obj\Debug\net8.0-windows\RSA.dll
+E:\antoanmang\RSA\RSA_project\obj\Debug\net8.0-windows\refint\RSA.dll
+E:\antoanmang\RSA\RSA_project\obj\Debug\net8.0-windows\RSA.pdb
+E:\antoanmang\RSA\RSA_project\obj\Debug\net8.0-windows\RSA.genruntimeconfig.cache
+E:\antoanmang\RSA\RSA_project\obj\Debug\net8.0-windows\ref\RSA.dll

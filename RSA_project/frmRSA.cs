@@ -5,9 +5,9 @@ using System.Windows.Forms;
 
 namespace RSA
 {
-	public partial class Form1 : Form
+	public partial class frmRSA : Form
 	{
-		public Form1()
+		public frmRSA()
 		{
 			InitializeComponent();
 		}

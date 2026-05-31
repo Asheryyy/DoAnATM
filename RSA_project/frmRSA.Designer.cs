@@ -1,6 +1,6 @@
 ﻿namespace RSA
 {
-	partial class Form1
+	partial class frmRSA
 	{
 		/// <summary>
 		///  Required designer variable.
@@ -43,9 +43,10 @@
 			// 
 			// btnTaoKhoa
 			// 
-			btnTaoKhoa.Location = new Point(798, 311);
+			btnTaoKhoa.Location = new Point(491, 194);
+			btnTaoKhoa.Margin = new Padding(2, 2, 2, 2);
 			btnTaoKhoa.Name = "btnTaoKhoa";
-			btnTaoKhoa.Size = new Size(212, 46);
+			btnTaoKhoa.Size = new Size(130, 29);
 			btnTaoKhoa.TabIndex = 0;
 			btnTaoKhoa.Text = "Tạo khóa mới";
 			btnTaoKhoa.UseVisualStyleBackColor = true;
@@ -53,43 +54,48 @@
 			// 
 			// txtInput
 			// 
-			txtInput.Location = new Point(-4, 188);
+			txtInput.Location = new Point(-2, 118);
+			txtInput.Margin = new Padding(2, 2, 2, 2);
 			txtInput.Multiline = true;
 			txtInput.Name = "txtInput";
-			txtInput.Size = new Size(697, 783);
+			txtInput.Size = new Size(430, 491);
 			txtInput.TabIndex = 1;
 			// 
 			// txtOutput
 			// 
-			txtOutput.Location = new Point(1131, 199);
+			txtOutput.Location = new Point(696, 124);
+			txtOutput.Margin = new Padding(2, 2, 2, 2);
 			txtOutput.Multiline = true;
 			txtOutput.Name = "txtOutput";
-			txtOutput.Size = new Size(748, 783);
+			txtOutput.Size = new Size(462, 491);
 			txtOutput.TabIndex = 2;
 			// 
 			// label1
 			// 
 			label1.AutoSize = true;
-			label1.Location = new Point(164, 51);
+			label1.Location = new Point(101, 32);
+			label1.Margin = new Padding(2, 0, 2, 0);
 			label1.Name = "label1";
-			label1.Size = new Size(142, 32);
+			label1.Size = new Size(88, 20);
 			label1.TabIndex = 3;
 			label1.Text = "Mã ban đầu";
 			// 
 			// label2
 			// 
 			label2.AutoSize = true;
-			label2.Location = new Point(1238, 51);
+			label2.Location = new Point(762, 32);
+			label2.Margin = new Padding(2, 0, 2, 0);
 			label2.Name = "label2";
-			label2.Size = new Size(129, 32);
+			label2.Size = new Size(79, 20);
 			label2.TabIndex = 4;
 			label2.Text = "Mã lúc sau";
 			// 
 			// btnMaHoa
 			// 
-			btnMaHoa.Location = new Point(798, 544);
+			btnMaHoa.Location = new Point(491, 340);
+			btnMaHoa.Margin = new Padding(2, 2, 2, 2);
 			btnMaHoa.Name = "btnMaHoa";
-			btnMaHoa.Size = new Size(212, 46);
+			btnMaHoa.Size = new Size(130, 29);
 			btnMaHoa.TabIndex = 0;
 			btnMaHoa.Text = "Mã hóa";
 			btnMaHoa.UseVisualStyleBackColor = true;
@@ -97,9 +103,10 @@
 			// 
 			// btnGiaiMa
 			// 
-			btnGiaiMa.Location = new Point(798, 784);
+			btnGiaiMa.Location = new Point(491, 490);
+			btnGiaiMa.Margin = new Padding(2, 2, 2, 2);
 			btnGiaiMa.Name = "btnGiaiMa";
-			btnGiaiMa.Size = new Size(212, 46);
+			btnGiaiMa.Size = new Size(130, 29);
 			btnGiaiMa.TabIndex = 0;
 			btnGiaiMa.Text = "Giải mã";
 			btnGiaiMa.UseVisualStyleBackColor = true;
@@ -108,50 +115,54 @@
 			// txtPublicKey
 			// 
 			txtPublicKey.BackColor = SystemColors.ActiveCaption;
-			txtPublicKey.Location = new Point(402, 104);
+			txtPublicKey.Location = new Point(247, 65);
+			txtPublicKey.Margin = new Padding(2, 2, 2, 2);
 			txtPublicKey.Multiline = true;
 			txtPublicKey.Name = "txtPublicKey";
 			txtPublicKey.ReadOnly = true;
-			txtPublicKey.Size = new Size(291, 78);
+			txtPublicKey.Size = new Size(181, 50);
 			txtPublicKey.TabIndex = 5;
 			txtPublicKey.TextAlign = HorizontalAlignment.Center;
 			// 
 			// txtPrivateKey
 			// 
 			txtPrivateKey.BackColor = SystemColors.ActiveCaption;
-			txtPrivateKey.Location = new Point(1559, 119);
+			txtPrivateKey.Location = new Point(959, 74);
+			txtPrivateKey.Margin = new Padding(2, 2, 2, 2);
 			txtPrivateKey.Multiline = true;
 			txtPrivateKey.Name = "txtPrivateKey";
 			txtPrivateKey.ReadOnly = true;
-			txtPrivateKey.Size = new Size(320, 78);
+			txtPrivateKey.Size = new Size(198, 50);
 			txtPrivateKey.TabIndex = 6;
 			txtPrivateKey.TextAlign = HorizontalAlignment.Center;
 			// 
 			// label3
 			// 
 			label3.AutoSize = true;
-			label3.Location = new Point(41, 122);
+			label3.Location = new Point(25, 76);
+			label3.Margin = new Padding(2, 0, 2, 0);
 			label3.Name = "label3";
 			label3.RightToLeft = RightToLeft.No;
-			label3.Size = new Size(117, 32);
+			label3.Size = new Size(73, 20);
 			label3.TabIndex = 7;
 			label3.Text = "PublicKey";
 			// 
 			// label4
 			// 
 			label4.AutoSize = true;
-			label4.Location = new Point(1107, 122);
+			label4.Location = new Point(681, 76);
+			label4.Margin = new Padding(2, 0, 2, 0);
 			label4.Name = "label4";
 			label4.RightToLeft = RightToLeft.No;
-			label4.Size = new Size(125, 32);
+			label4.Size = new Size(78, 20);
 			label4.TabIndex = 7;
 			label4.Text = "PrivateKey";
 			// 
-			// Form1
+			// frmRSA
 			// 
-			AutoScaleDimensions = new SizeF(13F, 32F);
+			AutoScaleDimensions = new SizeF(8F, 20F);
 			AutoScaleMode = AutoScaleMode.Font;
-			ClientSize = new Size(1880, 981);
+			ClientSize = new Size(1157, 613);
 			Controls.Add(label4);
 			Controls.Add(label3);
 			Controls.Add(txtPrivateKey);
@@ -163,7 +174,8 @@
 			Controls.Add(btnGiaiMa);
 			Controls.Add(btnMaHoa);
 			Controls.Add(btnTaoKhoa);
-			Name = "Form1";
+			Margin = new Padding(2, 2, 2, 2);
+			Name = "frmRSA";
 			Text = "Form1";
 			ResumeLayout(false);
 			PerformLayout();
